@@ -1,0 +1,32 @@
+{
+  "model_name": "Decision Tree",
+  "model_status": "Provisional",
+  "features": [
+    "Crop",
+    "Plant part",
+    "Cellulose (%)",
+    "Lignin (%)",
+    "Ash (%)"
+  ],
+  "target": "Fiber_Suitability",
+  "classes": [
+    "Highly Suitable",
+    "Moderately Suitable",
+    "Not Suitable",
+    "Suitable"
+  ],
+  "training_records": 149,
+  "availability_season_column": "Availability_Season",
+  "availability_season_is_model_feature": false,
+  "crop_season_mapping": {
+    "Barley": "Rabi",
+    "Maize": "All Year Round",
+    "Rice": "Kharif",
+    "Sorghum": "Kharif",
+    "Wheat": "Rabi",
+    "Soybean": "Kharif"
+  },
+  "model_file": "models/agrifiber_Decision Tree_model.joblib",
+  "model_sha256": "24bed956e2a8ec78c67366daa9c05d95c81185a21ee68ea6ed90511fe7421720",
+  "inference_note": "The application loads this saved Decision Tree pipeline. Inference inputs are constructed with exactly the five original training features; Availability_Season is used only by the recommendation ranking layer."
+}
